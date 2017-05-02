@@ -66,11 +66,13 @@ make sync
 
 # setup and running geonode - qgis server - inasafe on *deployment*
 cd ../deployment
+
 The following steps must be done manually because it depends on your local configuration
 * rename deployment/ansible/development/group_vars/all.sample.yml to all.yml
 * change remote_user & remote_group to <your_local_login_name> & staff
 * change project_path to <your local docker_geosafe path>
 * change SITE_URL & GEONODE_BASE_URL to ip address -> run ifconfig in terminal to obtain ip address. 
+
 make setup-ansible
 #copy deployment/docker-compose.override.sample.yml to docker-compose.override.yml
 make build
